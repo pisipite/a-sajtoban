@@ -2225,25 +2225,5 @@
     "context": "A kereső K-Monitor-említést jelez, de a cikk szövege nem volt automatikusan hozzáférhető.",
     "context_source": "unavailable",
     "context_checked_at": ""
-  },
-  {
-    "id": "06fbdd2726de1fec",
-    "kind": "candidate",
-    "date": "2026-10-29",
-    "title": "BrandContent: Saját kaland, saját autó nélkül – carsharing az őszi kirándulásokhoz",
-    "source": "hvg.hu",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOejZZYWI2bXk5enJfb20zaFlQYWtHN202SzlBQU0tMVpLOUU5anlnVENPWUttd284QXAwUzdzX29KSWRaUmFkcGE4cWRiaUlWMHZKaEVWY284bWMyS3JBZmVTU2JaY3RFb1ZwQzFtTjZrMjdScy1FS2RCcHgyaVFqd3RqbFlIVEVZc000aFVVR2REVzN6?oc=5",
-    "google_news_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOejZZYWI2bXk5enJfb20zaFlQYWtHN202SzlBQU0tMVpLOUU5anlnVENPWUttd284QXAwUzdzX29KSWRaUmFkcGE4cWRiaUlWMHZKaEVWY284bWMyS3JBZmVTU2JaY3RFb1ZwQzFtTjZrMjdScy1FS2RCcHgyaVFqd3RqbFlIVEVZc000aFVVR2REVzN6?oc=5",
-    "topic": "",
-    "article_type": "",
-    "score": 37,
-    "reasons": [
-      "Névkeresésből érkezett",
-      "Korábban releváns forrás"
-    ],
-    "first_seen": "2026-11-12T08:24:30+00:00",
-    "context": "A kereső K-Monitor-említést jelez, de a cikk szövege nem volt automatikusan hozzáférhető.",
-    "context_source": "unavailable",
-    "context_checked_at": ""
   }
 ]
