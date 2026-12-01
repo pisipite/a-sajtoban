@@ -848,6 +848,26 @@
     "context_checked_at": ""
   },
   {
+    "id": "110e17553b7166e1",
+    "kind": "candidate",
+    "date": "2026-11-10",
+    "title": "Balásy után újabb NER-es bástyát döntenek le: az NKOH megtöri a p2m egyeduralmát",
+    "source": "Telex",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVEMxWjRxVmI4M1hKdlNfbXQ4NHpDbUNLNnotVi1UbWxtMkNNM19FV3VWTVNZbGlxM0pLS09aSkdhUEUxRERraU8zY0lSdUF2WXRndldPYXlrT1ktTWNoY2ZvbXcxc2lhRmNxMG5HR1hyUmZVZERXNW9fWWZ3ZnJuUnNHS05yWVNiR19qWUtubGdYMi1KanYtczd0S1h4cGljbXVVYw?oc=5",
+    "google_news_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVEMxWjRxVmI4M1hKdlNfbXQ4NHpDbUNLNnotVi1UbWxtMkNNM19FV3VWTVNZbGlxM0pLS09aSkdhUEUxRERraU8zY0lSdUF2WXRndldPYXlrT1ktTWNoY2ZvbXcxc2lhRmNxMG5HR1hyUmZVZERXNW9fWWZ3ZnJuUnNHS05yWVNiR19qWUtubGdYMi1KanYtczd0S1h4cGljbXVVYw?oc=5",
+    "topic": "",
+    "article_type": "",
+    "score": 37,
+    "reasons": [
+      "Névkeresésből érkezett",
+      "Korábban releváns forrás"
+    ],
+    "first_seen": "2026-12-01T03:56:16+00:00",
+    "context": "A kereső K-Monitor-említést jelez, de a cikk szövege nem volt automatikusan hozzáférhető.",
+    "context_source": "unavailable",
+    "context_checked_at": ""
+  },
+  {
     "id": "3cc451eb833a214e",
     "kind": "candidate",
     "date": "2026-11-10",
@@ -2025,144 +2045,6 @@
     "reasons": [
       "Névkeresésből érkezett",
       "Korábban releváns forrás"
-    ],
-    "first_seen": "2026-11-17T21:48:52+00:00",
-    "context": "A kereső K-Monitor-említést jelez, de a cikk szövege nem volt automatikusan hozzáférhető.",
-    "context_source": "unavailable",
-    "context_checked_at": ""
-  },
-  {
-    "id": "853953743611152c",
-    "kind": "candidate",
-    "date": "2026-10-31",
-    "title": "Rendszerhiba: eltűnő közpénzek, háttérbe szorított tudomány – két történet ugyanarról a hatalomról",
-    "source": "Klubrádió",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObkNQbktyTHFLeGo1WThqaE1ZcUpITHFYa1JZRkR4NmdWbHZjbzEzTENMb2JNSjdqMk40UzhXYnZhcFJpN0k2VnVEQUZvR3ViQzF3b2tZRm5TVVRvTldaNFRDVTRSUkwzb3ZxeEx0aUhubmNsR1V3R1VhYkVZamkwdHZvbzlpaG1Za1hERUJyRTBhSXFUbmt0Z3Qya01jLWEwRDhONzc0UW1BZ1o3a0lvUUpEUGxfWWdOOU1PSEx0ZnJNNDdOSndtckJadUtEZw?oc=5",
-    "google_news_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObkNQbktyTHFLeGo1WThqaE1ZcUpITHFYa1JZRkR4NmdWbHZjbzEzTENMb2JNSjdqMk40UzhXYnZhcFJpN0k2VnVEQUZvR3ViQzF3b2tZRm5TVVRvTldaNFRDVTRSUkwzb3ZxeEx0aUhubmNsR1V3R1VhYkVZamkwdHZvbzlpaG1Za1hERUJyRTBhSXFUbmt0Z3Qya01jLWEwRDhONzc0UW1BZ1o3a0lvUUpEUGxfWWdOOU1PSEx0ZnJNNDdOSndtckJadUtEZw?oc=5",
-    "topic": "",
-    "article_type": "",
-    "score": 42,
-    "reasons": [
-      "Névkeresésből érkezett",
-      "Korábban releváns forrás",
-      "Témaegyezés: közpénz"
-    ],
-    "first_seen": "2026-11-01T18:26:59+00:00",
-    "context": "A kereső K-Monitor-említést jelez, de a cikk szövege nem volt automatikusan hozzáférhető.",
-    "context_source": "unavailable",
-    "context_checked_at": ""
-  },
-  {
-    "id": "eae275fb7e8c227d",
-    "kind": "candidate",
-    "date": "2026-10-31",
-    "title": "Költségvetés 2027: kevesebbet jut a közmédiára, és nulla forintot propagandára",
-    "source": "savariaforum.hu",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ0RXbHhKXzJPUW9LZjNBYWpaRWZXSklYZTJQeFQ0NFFBb2F2R24xdGpQUWE1emY5MnFJRlNKUXJsTFoxVkF1T1I2amNVeUhJNjlPdnU4M1VOQXpraWNldThSRVpMSGp4SHFPNUNoUjJ5OGxxbi1sNXg0eWNyN3hleGdtNUhiNllrcUxSbnJOSkNsVHlZVGxRcFlqYzdLQmhkSi1YZzFXcnpFUlhTSjJr?oc=5",
-    "google_news_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ0RXbHhKXzJPUW9LZjNBYWpaRWZXSklYZTJQeFQ0NFFBb2F2R24xdGpQUWE1emY5MnFJRlNKUXJsTFoxVkF1T1I2amNVeUhJNjlPdnU4M1VOQXpraWNldThSRVpMSGp4SHFPNUNoUjJ5OGxxbi1sNXg0eWNyN3hleGdtNUhiNllrcUxSbnJOSkNsVHlZVGxRcFlqYzdLQmhkSi1YZzFXcnpFUlhTSjJr?oc=5",
-    "topic": "költségvetés",
-    "article_type": "",
-    "score": 39,
-    "reasons": [
-      "Névkeresésből érkezett",
-      "Témaegyezés: propaganda",
-      "Korábbi témával egyezik"
-    ],
-    "first_seen": "2026-11-14T18:45:31+00:00",
-    "context": "A kereső K-Monitor-említést jelez, de a cikk szövege nem volt automatikusan hozzáférhető.",
-    "context_source": "unavailable",
-    "context_checked_at": ""
-  },
-  {
-    "id": "48dd4c87e7f41dcb",
-    "kind": "candidate",
-    "date": "2026-10-31",
-    "title": "Költségvetés 2027: Csökkenő kiadásokkal és növekvő bevételekkel számol a kormány",
-    "source": "savariaforum.hu",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMXp2YUhiRUNVRFNWYU0wMXFLT1NPTnFZdU5SdTluVnRqYXk5MkRIMjVXeEVOVHBvSUJsQWZob1BjZl9UTmJqd3ZFOWRkcHRWSmEySGY0WWRVZTVvckVGYkRSUnpSdjhMSURxVk96cFBVSEg0dGZaR3N5eUZ6dVRhV2VuMkpkUjNPQURNdU5Bb1hmQ2VBUDV3SFdlVFpmSUlVbHYySDhJa1o0Um5LdGFEN3J0TQ?oc=5",
-    "google_news_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMXp2YUhiRUNVRFNWYU0wMXFLT1NPTnFZdU5SdTluVnRqYXk5MkRIMjVXeEVOVHBvSUJsQWZob1BjZl9UTmJqd3ZFOWRkcHRWSmEySGY0WWRVZTVvckVGYkRSUnpSdjhMSURxVk96cFBVSEg0dGZaR3N5eUZ6dVRhV2VuMkpkUjNPQURNdU5Bb1hmQ2VBUDV3SFdlVFpmSUlVbHYySDhJa1o0Um5LdGFEN3J0TQ?oc=5",
-    "topic": "költségvetés",
-    "article_type": "",
-    "score": 34,
-    "reasons": [
-      "Névkeresésből érkezett",
-      "Korábbi témával egyezik"
-    ],
-    "first_seen": "2026-11-16T22:56:15+00:00",
-    "context": "A kereső K-Monitor-említést jelez, de a cikk szövege nem volt automatikusan hozzáférhető.",
-    "context_source": "unavailable",
-    "context_checked_at": ""
-  },
-  {
-    "id": "3098e00c6d952961",
-    "kind": "candidate",
-    "date": "2026-10-31",
-    "title": "Vadgázolás után ütközött össze két autó a 74-es főúton",
-    "source": "savariaforum.hu",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVV9KZks5YmhtMWMzc0NFV2RVTzJiTlBhbjF0ZXBFS3JDTGk4QTdaSFVueGppQnpBWjVWMGMtXzhSX0dsUF93aVVZdUFHaDRrblpGb05yX1ZRVEwwdmFEcTNyLXRwRXlLRlNvaHFCMEFXRkZfZ0lTT3JXd1VITzktX2x2anRtWU4tZnBOQlBqc3Bkdw?oc=5",
-    "google_news_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVV9KZks5YmhtMWMzc0NFV2RVTzJiTlBhbjF0ZXBFS3JDTGk4QTdaSFVueGppQnpBWjVWMGMtXzhSX0dsUF93aVVZdUFHaDRrblpGb05yX1ZRVEwwdmFEcTNyLXRwRXlLRlNvaHFCMEFXRkZfZ0lTT3JXd1VITzktX2x2anRtWU4tZnBOQlBqc3Bkdw?oc=5",
-    "topic": "",
-    "article_type": "",
-    "score": 28,
-    "reasons": [
-      "Névkeresésből érkezett"
-    ],
-    "first_seen": "2026-11-14T18:45:31+00:00",
-    "context": "A kereső K-Monitor-említést jelez, de a cikk szövege nem volt automatikusan hozzáférhető.",
-    "context_source": "unavailable",
-    "context_checked_at": ""
-  },
-  {
-    "id": "49b86dc0625e953d",
-    "kind": "candidate",
-    "date": "2026-10-31",
-    "title": "Megpördült és többször szalagkorlátnak csapódott egy autó a 86-os főúton",
-    "source": "savariaforum.hu",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQVVuR2Y5b1kzdUpkaGJEcWJia3RkZ3Z1MldXS2I5SWRHLTFwRjE4QXVlSFkwcWZtNWRJZm9WY0RsMVJpUGNkOU5ENVZSaHJGdjltTlVZdEdQQVhpMUhMaV9CeGNGVWFBMklVZUFuUTJycUgzQ2xBaUpsNVZmbXNpcldlRXV6U1VwdG1wY1V1ZjZNakk0TmFBaFluRQ?oc=5",
-    "google_news_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQVVuR2Y5b1kzdUpkaGJEcWJia3RkZ3Z1MldXS2I5SWRHLTFwRjE4QXVlSFkwcWZtNWRJZm9WY0RsMVJpUGNkOU5ENVZSaHJGdjltTlVZdEdQQVhpMUhMaV9CeGNGVWFBMklVZUFuUTJycUgzQ2xBaUpsNVZmbXNpcldlRXV6U1VwdG1wY1V1ZjZNakk0TmFBaFluRQ?oc=5",
-    "topic": "",
-    "article_type": "",
-    "score": 28,
-    "reasons": [
-      "Névkeresésből érkezett"
-    ],
-    "first_seen": "2026-11-15T07:55:05+00:00",
-    "context": "A kereső K-Monitor-említést jelez, de a cikk szövege nem volt automatikusan hozzáférhető.",
-    "context_source": "unavailable",
-    "context_checked_at": ""
-  },
-  {
-    "id": "3458050990228152",
-    "kind": "candidate",
-    "date": "2026-10-31",
-    "title": "Öt halálos áldozatot követelt a balatoni nyár, a vízirendészek 215 emberen segítettek",
-    "source": "savariaforum.hu",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTURPcHZpT1h4Q2kwb0JaSkNUVzM1U01uTXlTY192cllBVGxJQjZwN24ydVdwUWF6ZWE5cjhhaW85TW93QWxRYlR6ZW1oVENnTUl1S1ExcXhPTVJERW9PX3VDTkhzTy15eGN3MWx4Y283N1VkNXEzbVVnUF9pZEdmR0NuZFFwU3VmYmdtODVnM2tUNGxu?oc=5",
-    "google_news_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTURPcHZpT1h4Q2kwb0JaSkNUVzM1U01uTXlTY192cllBVGxJQjZwN24ydVdwUWF6ZWE5cjhhaW85TW93QWxRYlR6ZW1oVENnTUl1S1ExcXhPTVJERW9PX3VDTkhzTy15eGN3MWx4Y283N1VkNXEzbVVnUF9pZEdmR0NuZFFwU3VmYmdtODVnM2tUNGxu?oc=5",
-    "topic": "",
-    "article_type": "",
-    "score": 28,
-    "reasons": [
-      "Névkeresésből érkezett"
-    ],
-    "first_seen": "2026-11-15T19:23:48+00:00",
-    "context": "A kereső K-Monitor-említést jelez, de a cikk szövege nem volt automatikusan hozzáférhető.",
-    "context_source": "unavailable",
-    "context_checked_at": ""
-  },
-  {
-    "id": "e8f5e42c34e764fd",
-    "kind": "candidate",
-    "date": "2026-10-31",
-    "title": "ANTI-addict: Osztrák–magyar összefogással szólítják meg a fiatalokat a függőségek megelőzéséért Szombathelyen",
-    "source": "savariaforum.hu",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdnQycmxSNzRacWZ3cVJyOGhPSG11N0tpQlduVXlTLVRMR0FOQnlONFNwcnJVeko5YVBtTU54U0VIMVZ2OTlnM3Y3UFg1c2ZUNWFDcVpaWFR4WDRtcUFLQ0R3WXlVT0cxRGdNdTNLWHZodmpRVXp2V210YnFTZTVpMlFld2d5b0QwdDc1aDJpMFVnaGFWd1VYeTM1cllJdk11MzUzRFpuMjVlazJON3VtLTlaMA?oc=5",
-    "google_news_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdnQycmxSNzRacWZ3cVJyOGhPSG11N0tpQlduVXlTLVRMR0FOQnlONFNwcnJVeko5YVBtTU54U0VIMVZ2OTlnM3Y3UFg1c2ZUNWFDcVpaWFR4WDRtcUFLQ0R3WXlVT0cxRGdNdTNLWHZodmpRVXp2V210YnFTZTVpMlFld2d5b0QwdDc1aDJpMFVnaGFWd1VYeTM1cllJdk11MzUzRFpuMjVlazJON3VtLTlaMA?oc=5",
-    "topic": "",
-    "article_type": "",
-    "score": 28,
-    "reasons": [
-      "Névkeresésből érkezett"
     ],
     "first_seen": "2026-11-17T21:48:52+00:00",
     "context": "A kereső K-Monitor-említést jelez, de a cikk szövege nem volt automatikusan hozzáférhető.",

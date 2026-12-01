@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-30T09:56:45+00:00",
-  "candidate_count": 107,
+  "updated_at": "2026-12-01T03:56:16+00:00",
+  "candidate_count": 101,
   "lookback_days": 30,
-  "new_count": 0,
+  "new_count": 1,
   "high_confidence_new_count": 0,
   "successful_query_count": 3,
   "configured_query_count": 3,
