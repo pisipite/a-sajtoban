@@ -1744,44 +1744,5 @@
     "context": "A kereső K-Monitor-említést jelez, de a cikk szövege nem volt automatikusan hozzáférhető.",
     "context_source": "unavailable",
     "context_checked_at": ""
-  },
-  {
-    "id": "350923e6df4c9549",
-    "kind": "candidate",
-    "date": "2026-11-07",
-    "title": "Orbán Viktor és Varga Mihály sem tehet úgy, mintha semmiről sem tudott volna",
-    "source": "Hírstart",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVndLdzJ0ZVREYm5OZmFDc2JDUXE5X3JSbjBwVjJmazRGOV9mdTgzb3FHYTdMTXNtWkdrNk5WZnNwd1RxMlhoOTJFeENUU3dwdjh1aHVZWEJ4eWF6LXdNamhqblZBVUtOQm1Jbm00N2g0ZW5Za2NqdnhseC03cHktYW1USjh2Q1pqbXEwbERhWjZIVFk0cHpfNUZrOGlMTkl2aEJYVUxncDdzOXJHemJuag?oc=5",
-    "google_news_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVndLdzJ0ZVREYm5OZmFDc2JDUXE5X3JSbjBwVjJmazRGOV9mdTgzb3FHYTdMTXNtWkdrNk5WZnNwd1RxMlhoOTJFeENUU3dwdjh1aHVZWEJ4eWF6LXdNamhqblZBVUtOQm1Jbm00N2g0ZW5Za2NqdnhseC03cHktYW1USjh2Q1pqbXEwbERhWjZIVFk0cHpfNUZrOGlMTkl2aEJYVUxncDdzOXJHemJuag?oc=5",
-    "topic": "",
-    "article_type": "",
-    "score": 37,
-    "reasons": [
-      "Névkeresésből érkezett",
-      "Korábban releváns forrás"
-    ],
-    "first_seen": "2026-11-09T08:04:13+00:00",
-    "context": "A kereső K-Monitor-említést jelez, de a cikk szövege nem volt automatikusan hozzáférhető.",
-    "context_source": "unavailable",
-    "context_checked_at": ""
-  },
-  {
-    "id": "052394e95dd0d351",
-    "kind": "candidate",
-    "date": "2026-11-07",
-    "title": "Kiderült, hogy több mint 73 milliót kapott még Ókovács a fizetésén felül",
-    "source": "Kontroll",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTGNOYl9DLTZMMHJBY1BOV3NjT0p0d2pPTW5NbTRBT0tMcHdkbUtGekUwd1VuWXJtT2J6aHdKZFlRajc1VTlBRm5xN0JQQWkzTFJoczFvdVlrSE1BRk9GdWFFdzNMaGdyNHpWYURxSUs3Z2JoZ1dmNDIzc0RhejdrcHJWa29HM2R6aVotVHczeGpKdGlwbkZ6LVNrSTY0cGkxRUNPVmh5NVd0VnJiUVJYbzRqVDUwR2RRSGc?oc=5",
-    "google_news_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTGNOYl9DLTZMMHJBY1BOV3NjT0p0d2pPTW5NbTRBT0tMcHdkbUtGekUwd1VuWXJtT2J6aHdKZFlRajc1VTlBRm5xN0JQQWkzTFJoczFvdVlrSE1BRk9GdWFFdzNMaGdyNHpWYURxSUs3Z2JoZ1dmNDIzc0RhejdrcHJWa29HM2R6aVotVHczeGpKdGlwbkZ6LVNrSTY0cGkxRUNPVmh5NVd0VnJiUVJYbzRqVDUwR2RRSGc?oc=5",
-    "topic": "",
-    "article_type": "",
-    "score": 28,
-    "reasons": [
-      "Névkeresésből érkezett"
-    ],
-    "first_seen": "2026-11-08T18:23:15+00:00",
-    "context": "A kereső K-Monitor-említést jelez, de a cikk szövege nem volt automatikusan hozzáférhető.",
-    "context_source": "unavailable",
-    "context_checked_at": ""
   }
 ]
