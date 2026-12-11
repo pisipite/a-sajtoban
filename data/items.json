@@ -1,5 +1,25 @@
 [
   {
+    "id": "1739cd05986d679f",
+    "kind": "candidate",
+    "date": "2026-12-10",
+    "title": "Orbán Viktor főszerkesztő lett",
+    "source": "Magyar Nemzet",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBOSmF0bi12WVhZU25aM1N5TWQxMlRwY2g1X2pmSk16c2ZZUGVUVjdaeFdlYmM1cWNRNDZLNUUydkJkVUljTjdSM0x4ellNWnRuSk5RbFVnSGp6RXFLRUxNM1FxSmpwZHc5ZWRyTFM0VUJoZXNHUU5zRy1B?oc=5",
+    "google_news_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBOSmF0bi12WVhZU25aM1N5TWQxMlRwY2g1X2pmSk16c2ZZUGVUVjdaeFdlYmM1cWNRNDZLNUUydkJkVUljTjdSM0x4ellNWnRuSk5RbFVnSGp6RXFLRUxNM1FxSmpwZHc5ZWRyTFM0VUJoZXNHUU5zRy1B?oc=5",
+    "topic": "",
+    "article_type": "",
+    "score": 37,
+    "reasons": [
+      "Névkeresésből érkezett",
+      "Korábban releváns forrás"
+    ],
+    "first_seen": "2026-12-11T16:30:30+00:00",
+    "context": "A kereső K-Monitor-említést jelez, de a cikk szövege nem volt automatikusan hozzáférhető.",
+    "context_source": "unavailable",
+    "context_checked_at": ""
+  },
+  {
     "id": "1afb8cbef6cf96e6",
     "kind": "candidate",
     "date": "2026-12-09",
@@ -218,6 +238,26 @@
       "Korábbi témával egyezik"
     ],
     "first_seen": "2026-11-25T22:36:25+00:00",
+    "context": "A kereső K-Monitor-említést jelez, de a cikk szövege nem volt automatikusan hozzáférhető.",
+    "context_source": "unavailable",
+    "context_checked_at": ""
+  },
+  {
+    "id": "fad4b031dbb01169",
+    "kind": "candidate",
+    "date": "2026-11-25",
+    "title": "Munkanélküli-segélyre jelentkezik be Ókovács Szilveszter, az Operaház menesztett főigazgatója",
+    "source": "74nullanulla.hu",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZkU2cDgxWGNtV1YwS0JrbGRUQzZSNC1pTUtucTVaNjJsVFRSSGx2Q21GbHFVcUtnQ25kQzlHQUhPNjRYdXlPbkg4dUp2SnRfVmlaYWFuaE5reEVYcDAzNUhIUUhmMXd4XzBULVItRHVjdkJ5VUJGOWxNc0lCRThYRlc0SS1xQ3N6cXFNZF9Zdy1KUmdKbkNoNXBnVWMwcnVRSEN4TnRHMW9Qdw?oc=5",
+    "google_news_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZkU2cDgxWGNtV1YwS0JrbGRUQzZSNC1pTUtucTVaNjJsVFRSSGx2Q21GbHFVcUtnQ25kQzlHQUhPNjRYdXlPbkg4dUp2SnRfVmlaYWFuaE5reEVYcDAzNUhIUUhmMXd4XzBULVItRHVjdkJ5VUJGOWxNc0lCRThYRlc0SS1xQ3N6cXFNZF9Zdy1KUmdKbkNoNXBnVWMwcnVRSEN4TnRHMW9Qdw?oc=5",
+    "topic": "Operaház",
+    "article_type": "",
+    "score": 34,
+    "reasons": [
+      "Névkeresésből érkezett",
+      "Korábbi témával egyezik"
+    ],
+    "first_seen": "2026-12-11T16:30:31+00:00",
     "context": "A kereső K-Monitor-említést jelez, de a cikk szövege nem volt automatikusan hozzáférhető.",
     "context_source": "unavailable",
     "context_checked_at": ""
