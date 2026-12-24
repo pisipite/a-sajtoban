@@ -422,47 +422,5 @@
     "context": "A kereső K-Monitor-említést jelez, de a cikk szövege nem volt automatikusan hozzáférhető.",
     "context_source": "unavailable",
     "context_checked_at": ""
-  },
-  {
-    "id": "d66d8a10ca34e44b",
-    "kind": "candidate",
-    "date": "2026-11-23",
-    "title": "K-Monitor: Ókovács Szilveszter 73 milliót kapott a fizetésén felül",
-    "source": "Szeretlek Magyarország",
-    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTEdtX01vQzI3TmJhRWVBeE1Ta3hfcHh2ZGx2cEFfOEMzT2JSSF9oSTVQYVNHUUVaZjBXazVZTVdKUzRteDFNakZQZy1zNVFLZ1F2MWxwVHJZcU1peHlyelBuNXhmTkM0VkRLQzVvWW9iUzlSQ2hrUWJYZl9FdVhXQ2pFV0hwWFRJRlVhSnRRT2N1X1FDMFJmbHdxRXp2eE9uLWgzeUhLdjJmTFdMWkpfYlptdVJkd001WndpaGItRWFoRjdMdUFkZHFuc3IyZVl4c2w3b0ZFUDgwcFpaZm9CeTNlcmZnQi1XR0FER0d3?oc=5",
-    "google_news_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTEdtX01vQzI3TmJhRWVBeE1Ta3hfcHh2ZGx2cEFfOEMzT2JSSF9oSTVQYVNHUUVaZjBXazVZTVdKUzRteDFNakZQZy1zNVFLZ1F2MWxwVHJZcU1peHlyelBuNXhmTkM0VkRLQzVvWW9iUzlSQ2hrUWJYZl9FdVhXQ2pFV0hwWFRJRlVhSnRRT2N1X1FDMFJmbHdxRXp2eE9uLWgzeUhLdjJmTFdMWkpfYlptdVJkd001WndpaGItRWFoRjdMdUFkZHFuc3IyZVl4c2w3b0ZFUDgwcFpaZm9CeTNlcmZnQi1XR0FER0d3?oc=5",
-    "topic": "K-Monitor",
-    "article_type": "",
-    "score": 85,
-    "reasons": [
-      "Névkeresésből érkezett",
-      "A név szerepel a címben",
-      "Korábban releváns forrás",
-      "Korábbi témával egyezik"
-    ],
-    "first_seen": "2026-11-23T09:11:53+00:00",
-    "context": "A K-Monitor a cikk címében szerepel: „K-Monitor: Ókovács Szilveszter 73 milliót kapott a fizetésén felül”.",
-    "context_source": "unavailable",
-    "context_checked_at": ""
-  },
-  {
-    "id": "b24c8db2f4a93010",
-    "kind": "candidate",
-    "date": "2026-11-23",
-    "title": "Megszólalt Orbán Viktor stábja, hét autópálya-fejlesztés állhat le a kormány döntése miatt",
-    "source": "Contextus",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12ZW1ielFVNFVUbFhnVWJLM0tvZWxiZUo1ZUdkLTJmb0FlVEIyMVNzOE9jd0hxUlI1Ry1KajZRRHYtU21pTUF4U3U1WXFOX1hWNmNMT2gwN0JaYVNYNHFMRW9LT1piM3Itc01OSHd3cDAteWhFNEdn?oc=5",
-    "google_news_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12ZW1ielFVNFVUbFhnVWJLM0tvZWxiZUo1ZUdkLTJmb0FlVEIyMVNzOE9jd0hxUlI1Ry1KajZRRHYtU21pTUF4U3U1WXFOX1hWNmNMT2gwN0JaYVNYNHFMRW9LT1piM3Itc01OSHd3cDAteWhFNEdn?oc=5",
-    "topic": "",
-    "article_type": "",
-    "score": 37,
-    "reasons": [
-      "Névkeresésből érkezett",
-      "Korábban releváns forrás"
-    ],
-    "first_seen": "2026-11-24T00:59:37+00:00",
-    "context": "A kereső K-Monitor-említést jelez, de a cikk szövege nem volt automatikusan hozzáférhető.",
-    "context_source": "unavailable",
-    "context_checked_at": ""
   }
 ]
