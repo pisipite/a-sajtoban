@@ -284,44 +284,5 @@
     "context": "A kereső K-Monitor-említést jelez, de a cikk szövege nem volt automatikusan hozzáférhető.",
     "context_source": "unavailable",
     "context_checked_at": ""
-  },
-  {
-    "id": "6442176d1240cb65",
-    "kind": "candidate",
-    "date": "2026-11-26",
-    "title": "A Tiborcz Istvánhoz köthető Waberer’s reagált a postai ügyekben tett minisztériumi feljelentésre",
-    "source": "Telex",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaEUzQW0zaFFRSElzVTc4RF91STV3RnMxVUI1S1BKQU5HN2lMUk1zZDZzdlgyNVVnSlFYbUhxM3VXOFhYZXV5M1JPVzlkcXpzcnlDQVIwR2xUTXpnemNBOXFob0JlbFVkbno1VnpNMzY3WndPLUVOMTEtZVY1Nnp6QXVjU3dnOU1NWEJRVGh1OURFOEJqOGJBX1VWejFlWGdpeXRWVUNxdHB4enJ3YUl5VDF3?oc=5",
-    "google_news_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaEUzQW0zaFFRSElzVTc4RF91STV3RnMxVUI1S1BKQU5HN2lMUk1zZDZzdlgyNVVnSlFYbUhxM3VXOFhYZXV5M1JPVzlkcXpzcnlDQVIwR2xUTXpnemNBOXFob0JlbFVkbno1VnpNMzY3WndPLUVOMTEtZVY1Nnp6QXVjU3dnOU1NWEJRVGh1OURFOEJqOGJBX1VWejFlWGdpeXRWVUNxdHB4enJ3YUl5VDF3?oc=5",
-    "topic": "",
-    "article_type": "",
-    "score": 37,
-    "reasons": [
-      "Névkeresésből érkezett",
-      "Korábban releváns forrás"
-    ],
-    "first_seen": "2026-11-28T08:56:58+00:00",
-    "context": "A kereső K-Monitor-említést jelez, de a cikk szövege nem volt automatikusan hozzáférhető.",
-    "context_source": "unavailable",
-    "context_checked_at": ""
-  },
-  {
-    "id": "f632ba0edc80ea41",
-    "kind": "candidate",
-    "date": "2026-11-26",
-    "title": "Hűtlen kezelés gyanúja miatt tesz feljelentést a minisztérium a Magyar Posta 34 milliárd forintos ügyletei miatt",
-    "source": "Szegeder",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd1RsbWdlM1dScmhOYll2N2tKTHFHLVFqNnhkQVk2NmtQZnV3R19ieGlSOFNGTmYxRmQwV2czOThfN3k3ak9lcTJ6UGFrZ2t6VDZSdEN2OWd3RnhrNnVGSmc3N3kxR21CRlNiZ29PUXh6MklEMFRjckc1YzJXbmRQV0xHMEtCeXZwSTBURDZSWHotUnRCU1E?oc=5",
-    "google_news_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd1RsbWdlM1dScmhOYll2N2tKTHFHLVFqNnhkQVk2NmtQZnV3R19ieGlSOFNGTmYxRmQwV2czOThfN3k3ak9lcTJ6UGFrZ2t6VDZSdEN2OWd3RnhrNnVGSmc3N3kxR21CRlNiZ29PUXh6MklEMFRjckc1YzJXbmRQV0xHMEtCeXZwSTBURDZSWHotUnRCU1E?oc=5",
-    "topic": "",
-    "article_type": "",
-    "score": 28,
-    "reasons": [
-      "Névkeresésből érkezett"
-    ],
-    "first_seen": "2026-11-26T22:24:33+00:00",
-    "context": "A kereső K-Monitor-említést jelez, de a cikk szövege nem volt automatikusan hozzáférhető.",
-    "context_source": "unavailable",
-    "context_checked_at": ""
   }
 ]
